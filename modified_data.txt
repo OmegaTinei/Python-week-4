@@ -1,0 +1,4 @@
+--- Processed File: data.txt ---
+Word Count: 1
+
+OMEGA
